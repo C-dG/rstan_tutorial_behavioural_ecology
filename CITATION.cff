@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this tutorial in your research or teaching, please cite it as follows."
+title: "Tutorial on Bayesian statistical analysis using Stan for behavioural ecologists"
+authors:
+  - family-names: "de Groot"
+    given-names: "Corné"
+  - family-names: "Wijnhorst"
+    given-names: "Rori Efrain"
+version: 1.0.0
+date-released: 2026-12-10
+repository-code: "https://github.com/C-dG/rstan_tutorial_behavioural_ecology/"
+
+
+@misc{deGrootWijnhorst2026,
+  author       = {de Groot, Corné and Wijnhorst, Rori Efrain},
+  title        = {Tutorial on Bayesian statistical analysis using Stan for behavioural ecologists},
+  year         = {2026},
+  version      = {1.0.0},
+  howpublished = {\url{https://github.com/C-dG/rstan_tutorial_behavioural_ecology/}},
+  note         = {Open-source educational resource}
+}
